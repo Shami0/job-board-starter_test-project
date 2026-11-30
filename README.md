@@ -61,4 +61,5 @@ overlapping saves.
 
 ## What could I do with more time
 
-Adding proper ProstgreSQL database wit
+Adding proper ProstgreSQL database with drizzly-orm which allows faster quaries.
+And User Authentication.
